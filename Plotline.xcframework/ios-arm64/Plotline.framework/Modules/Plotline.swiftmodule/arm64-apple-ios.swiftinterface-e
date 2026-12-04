@@ -1052,7 +1052,11 @@ public class RewardSettings {
   public func getShouldDeferFlutterWidgetUpdates() -> Swift.Bool
   public func getFlutterWidgetUpdateMaxDeferralMs() -> Swift.Int
   public func setFlutterWidgetUpdateDeferral(shouldDefer: Swift.Bool, maxDeferralMs: Swift.Int)
+  public func getShouldDeferNativePageUpdates() -> Swift.Bool
+  public func setShouldDeferNativePageUpdates(shouldDeferNativePageUpdates: Swift.Bool)
   public func setShouldRefreshPageRowsIndividually(shouldRefreshPageRowsIndividually: Swift.Bool)
+  public func getShouldKeepPageRowsUntilReloaded() -> Swift.Bool
+  public func setShouldKeepPageRowsUntilReloaded(shouldKeepPageRowsUntilReloaded: Swift.Bool)
   public func getShouldLoadPageRowsIndividually() -> Swift.Bool
   public func getShouldKeepPageLoaderUntilFirstRow() -> Swift.Bool
   public func setShouldLoadPageRowsIndividually(shouldLoadPageRowsIndividually: Swift.Bool)
